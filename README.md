@@ -480,7 +480,3 @@ We welcome contributions! Here's how you can help improve the project:
 This project is licensed under the **[MIT](LICENSE)**.
 
 ---
-
-## Author
-
-Developed by [Avnish Kumar](https://github.com/theavnishkumar). Built for educational, security-focused, and full-stack learning purposes.
